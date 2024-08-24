@@ -1,0 +1,10 @@
+*.jed
+*.txt
+*.*workspace
+afterburner
+misc
+*.exe
+*.pld
+*.PLD
+*.JED
+*.zip
