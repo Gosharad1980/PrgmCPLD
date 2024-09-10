@@ -582,6 +582,10 @@
     [
       "49081260-d3db-4891-bc97-e468d504baf8",
       "Connection PCI CAN Express"
+    ],
+    [
+      "fa86b511-8370-4c39-ad1e-25f562d03628",
+      "PLCC44-84"
     ]
   ],
   "text_variables": {}
