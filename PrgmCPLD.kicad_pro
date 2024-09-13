@@ -609,10 +609,6 @@
     [
       "b26d10c1-0874-459a-80a4-e525262e670c",
       "Root"
-    ],
-    [
-      "49081260-d3db-4891-bc97-e468d504baf8",
-      "Connection PCI CAN Express"
     ]
   ],
   "text_variables": {}
