@@ -1,4 +1,4 @@
-44127184261248754
+44128910700201620
 4ms_Capacitor
 CP_Elec_5x5.3
 SMT capacitor, aluminium electrolytic, 5x5.3
@@ -2036,6 +2036,13 @@ resistor handsolder
 0
 2
 2
+AVR_H128-CAN
+SW_Slide_SPDT_Angled_CK_OS102011MA1Q_GND
+CuK miniature slide switch, OS series, SPDT, right angle, http://www.ckswitches.com/media/1428/os.pdf
+switch SPDT
+0
+5
+5
 ArduinoPerso
 Arduino_Micro
 Arduino Micro
