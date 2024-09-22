@@ -609,6 +609,18 @@
     [
       "b26d10c1-0874-459a-80a4-e525262e670c",
       "Root"
+    ],
+    [
+      "3192f6c9-b7a1-4ab3-91bc-45ef8f896da6",
+      "FTDI USB Tranceiver"
+    ],
+    [
+      "53037b20-c213-4373-a7cc-9e1ba318e54f",
+      "Level Shifter"
+    ],
+    [
+      "86aa8d48-0235-4102-915e-8f1cd64e58d7",
+      "JTAG2IDC"
     ]
   ],
   "text_variables": {}
