@@ -683,28 +683,6 @@
 		)
 		(uuid "cf23c0c9-20b3-452e-ba6b-24ef7c40d00e")
 	)
-	(global_label "VIO_SW"
-		(shape input)
-		(at 129.54 67.31 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "10b916e4-7954-4a00-bd6b-83c623e081e8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 57.6724 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(hierarchical_label "Ground"
 		(shape bidirectional)
 		(at 110.49 101.6 180)
