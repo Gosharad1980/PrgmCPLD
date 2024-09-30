@@ -619,8 +619,12 @@
       "Level Shifter"
     ],
     [
-      "86aa8d48-0235-4102-915e-8f1cd64e58d7",
-      "JTAG2IDC"
+      "a4d59dce-3f23-439a-8374-7cb8b05346f6",
+      "BreakOutBoard"
+    ],
+    [
+      "729b3b14-cb25-4bf2-8ef5-4134dfc45db2",
+      "PLCC"
     ]
   ],
   "text_variables": {}
