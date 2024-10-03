@@ -15601,46 +15601,6 @@
 				(hide yes)
 			)
 		)
-		(pin "TCK_VccT" output
-			(at 87.63 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-			(uuid "3cb400d1-149f-46ee-9c5a-1d396bd173a8")
-		)
-		(pin "TDO_VccU" output
-			(at 58.42 71.12 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "5216f3e6-8148-4c84-8bb7-8c1f6bb30507")
-		)
-		(pin "TDI_VccT" output
-			(at 87.63 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-			(uuid "22427d40-550a-406e-8acf-4d73d8c45403")
-		)
-		(pin "TMS_VccT" output
-			(at 87.63 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-			(uuid "5c07390b-85ac-48e9-b215-ee8e74d144b8")
-		)
 		(pin "Ground" bidirectional
 			(at 73.66 78.74 270)
 			(effects
@@ -15651,46 +15611,6 @@
 			)
 			(uuid "28f12942-9e25-45f0-8390-ed5f8c589679")
 		)
-		(pin "TMS_VccU" input
-			(at 58.42 73.66 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "169d82ca-4f7f-4c6c-a68c-5dd344b1d36f")
-		)
-		(pin "Tdo_VccT" input
-			(at 87.63 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-			(uuid "0d1504a3-f64d-415b-8a11-7b6d76e6a46d")
-		)
-		(pin "TDI_VccU" input
-			(at 58.42 68.58 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "050155ae-114b-416e-a0b4-9cf91ae2b6dc")
-		)
-		(pin "TCK_VccU" input
-			(at 58.42 66.04 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "d1d32d14-ebec-45a7-8150-d1682f4b52bb")
-		)
 		(pin "VccT" bidirectional
 			(at 73.66 60.96 90)
 			(effects
@@ -15700,6 +15620,86 @@
 				(justify right)
 			)
 			(uuid "a0fae34b-2adb-4ab5-bd8f-0c90bc8dc64a")
+		)
+		(pin "TDI_IN" input
+			(at 58.42 68.58 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f30991f2-1635-46ec-9af6-fe675d83ff99")
+		)
+		(pin "TDO_IN" input
+			(at 87.63 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7866cd56-5946-4f37-a356-98aa0ae29749")
+		)
+		(pin "TMS_IN" input
+			(at 58.42 73.66 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "189deb51-c482-4e68-815c-37642043457d")
+		)
+		(pin "TCK_IN" input
+			(at 58.42 66.04 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c535a7f4-a18d-4396-b73c-c41095b30397")
+		)
+		(pin "TDO_OUT" output
+			(at 58.42 71.12 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "46310b76-7644-4ed7-ae2c-4d5b8def0dd6")
+		)
+		(pin "TDI_OUT" output
+			(at 87.63 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1a44d884-2bd1-4d57-9ab7-f7cc7ca4f375")
+		)
+		(pin "TMS_OUT" output
+			(at 87.63 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a68bee1e-545f-44f7-bd49-bf12a97d4db3")
+		)
+		(pin "TCK_OUT" output
+			(at 87.63 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c2b42532-088d-4b63-97e6-83dfd08f34e3")
 		)
 		(instances
 			(project "PrgmCPLD"
