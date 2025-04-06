@@ -11892,7 +11892,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 130.81 34.29 0)
 			(effects
 				(font
@@ -12158,7 +12158,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 143.51 182.88 0)
 			(effects
 				(font
@@ -12357,7 +12357,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 153.67 182.88 0)
 			(effects
 				(font
@@ -12636,7 +12636,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 135.89 29.21 0)
 			(effects
 				(font
@@ -12771,7 +12771,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 113.03 34.29 0)
 			(effects
 				(font
@@ -12839,7 +12839,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 132.08 59.69 0)
 			(effects
 				(font
@@ -13103,7 +13103,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 144.78 59.69 0)
 			(effects
 				(font
@@ -13170,7 +13170,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 95.25 71.12 0)
 			(effects
 				(font
@@ -13369,7 +13369,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 80.01 22.86 0)
 			(effects
 				(font
@@ -13502,7 +13502,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 148.59 77.47 0)
 			(effects
 				(font
@@ -14305,7 +14305,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 80.01 31.75 0)
 			(effects
 				(font
@@ -14372,7 +14372,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 95.25 66.04 0)
 			(effects
 				(font
@@ -14441,7 +14441,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 133.35 182.88 0)
 			(effects
 				(font
@@ -14573,7 +14573,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 95.25 68.58 0)
 			(effects
 				(font
@@ -14946,7 +14946,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 162.56 182.88 0)
 			(effects
 				(font
@@ -15013,7 +15013,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 95.25 73.66 0)
 			(effects
 				(font
@@ -15286,7 +15286,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 138.43 59.69 0)
 			(effects
 				(font

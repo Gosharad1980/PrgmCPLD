@@ -1065,7 +1065,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_AKL_Double:C_Disc_D5.1mm_W3.2mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
 			(at 165.1 92.71 0)
 			(effects
 				(font
@@ -1132,7 +1132,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT_AKL_Double:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 100.33 109.22 0)
 			(effects
 				(font
