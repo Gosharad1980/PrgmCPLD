@@ -3463,7 +3463,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a5581a83-df27-4f0a-8abc-d6e1f8e061b7")
+			(uuid "a00d705b-e26b-466e-846b-88f48652fde0")
 		)
 		(pad "1" thru_hole circle
 			(at -1.697056 1.697056)
@@ -3475,7 +3475,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a5581a83-df27-4f0a-8abc-d6e1f8e061b7")
+			(uuid "6708bed3-cdda-4241-9c9b-614711ae53dc")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -2.4)
@@ -3487,7 +3487,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a5581a83-df27-4f0a-8abc-d6e1f8e061b7")
+			(uuid "00a2fa64-fe24-41ee-9d33-a2fb076cc251")
 		)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -3498,7 +3498,7 @@
 			(net 1 "GND")
 			(pinfunction "1")
 			(pintype "input")
-			(uuid "a5581a83-df27-4f0a-8abc-d6e1f8e061b7")
+			(uuid "2f8d7c09-6c44-4b71-aeb4-5b22a5a1f853")
 		)
 		(pad "1" thru_hole circle
 			(at 0 2.4)
@@ -3510,7 +3510,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a5581a83-df27-4f0a-8abc-d6e1f8e061b7")
+			(uuid "6d5da3db-2032-4801-b0d5-bd5031b48ce3")
 		)
 		(pad "1" thru_hole circle
 			(at 1.697056 -1.697056)
@@ -3522,7 +3522,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a5581a83-df27-4f0a-8abc-d6e1f8e061b7")
+			(uuid "b221e752-02b1-4883-a25c-636dda4e9f38")
 		)
 		(pad "1" thru_hole circle
 			(at 1.697056 1.697056)
@@ -3534,7 +3534,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a5581a83-df27-4f0a-8abc-d6e1f8e061b7")
+			(uuid "3cf139e5-de58-4e97-80fe-82945f12f432")
 		)
 		(pad "1" thru_hole circle
 			(at 2.4 0)
@@ -3546,7 +3546,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a5581a83-df27-4f0a-8abc-d6e1f8e061b7")
+			(uuid "450f2cd7-2057-4fd1-9b0e-109e864d792f")
 		)
 		(embedded_fonts no)
 	)
@@ -4242,7 +4242,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b884c2ee-34ed-408e-94b2-fbbfe1fe5fb0")
+			(uuid "04363038-e736-47f3-bbb1-aec6058c0191")
 		)
 		(pad "1" thru_hole circle
 			(at -1.697056 1.697056)
@@ -4254,7 +4254,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b884c2ee-34ed-408e-94b2-fbbfe1fe5fb0")
+			(uuid "766cad6f-72eb-497d-b088-dc1dbb590d75")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -2.4)
@@ -4266,7 +4266,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b884c2ee-34ed-408e-94b2-fbbfe1fe5fb0")
+			(uuid "c037a5ce-637b-4b0c-bbed-b40cdeded1cd")
 		)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -4277,7 +4277,7 @@
 			(net 1 "GND")
 			(pinfunction "1")
 			(pintype "input")
-			(uuid "b884c2ee-34ed-408e-94b2-fbbfe1fe5fb0")
+			(uuid "a78c89ea-8c25-41fb-8bc3-b4667b288fe2")
 		)
 		(pad "1" thru_hole circle
 			(at 0 2.4)
@@ -4289,7 +4289,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b884c2ee-34ed-408e-94b2-fbbfe1fe5fb0")
+			(uuid "4fd3d9c9-064c-404b-bf20-096492cd8227")
 		)
 		(pad "1" thru_hole circle
 			(at 1.697056 -1.697056)
@@ -4301,7 +4301,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b884c2ee-34ed-408e-94b2-fbbfe1fe5fb0")
+			(uuid "4d1394c7-0722-41b2-90b4-a146bf113dee")
 		)
 		(pad "1" thru_hole circle
 			(at 1.697056 1.697056)
@@ -4313,7 +4313,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b884c2ee-34ed-408e-94b2-fbbfe1fe5fb0")
+			(uuid "c2fc24c1-c994-42c7-9f4b-e153bb72031c")
 		)
 		(pad "1" thru_hole circle
 			(at 2.4 0)
@@ -4325,7 +4325,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b884c2ee-34ed-408e-94b2-fbbfe1fe5fb0")
+			(uuid "7b8d3ff9-d1ab-4e4b-b662-3583d804fd54")
 		)
 		(embedded_fonts no)
 	)
@@ -9430,7 +9430,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "62dbee25-fdb8-4c20-b283-c2061e221b2b")
+			(uuid "74a0a48c-fe6e-48bd-b087-4f1d62448b86")
 		)
 		(pad "1" thru_hole circle
 			(at -1.697056 1.697056)
@@ -9442,7 +9442,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "62dbee25-fdb8-4c20-b283-c2061e221b2b")
+			(uuid "98fb6089-e15b-446b-8721-9a5d2d7e1710")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -2.4)
@@ -9454,7 +9454,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "62dbee25-fdb8-4c20-b283-c2061e221b2b")
+			(uuid "72155f92-1477-4805-9e14-eb53649e0cfa")
 		)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -9465,7 +9465,7 @@
 			(net 1 "GND")
 			(pinfunction "1")
 			(pintype "input")
-			(uuid "62dbee25-fdb8-4c20-b283-c2061e221b2b")
+			(uuid "06792999-864f-4757-9b5d-cf337c458d26")
 		)
 		(pad "1" thru_hole circle
 			(at 0 2.4)
@@ -9477,7 +9477,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "62dbee25-fdb8-4c20-b283-c2061e221b2b")
+			(uuid "c4d44bc2-16a8-46e0-a80f-f6e4bbf6ee92")
 		)
 		(pad "1" thru_hole circle
 			(at 1.697056 -1.697056)
@@ -9489,7 +9489,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "62dbee25-fdb8-4c20-b283-c2061e221b2b")
+			(uuid "1cc66ca6-4f36-4eac-9e23-550150674d09")
 		)
 		(pad "1" thru_hole circle
 			(at 1.697056 1.697056)
@@ -9501,7 +9501,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "62dbee25-fdb8-4c20-b283-c2061e221b2b")
+			(uuid "f4020367-6763-46d3-896e-55f18e561617")
 		)
 		(pad "1" thru_hole circle
 			(at 2.4 0)
@@ -9513,7 +9513,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "62dbee25-fdb8-4c20-b283-c2061e221b2b")
+			(uuid "38e941bc-b504-4e25-9d43-43b2bcc4d07b")
 		)
 		(embedded_fonts no)
 	)
@@ -13300,7 +13300,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f10cdfa4-e6e1-4eb2-94b9-ad8562c038bd")
+			(uuid "245d196f-439e-4957-bb8f-cebb22010b36")
 		)
 		(pad "1" thru_hole circle
 			(at -1.697056 1.697056)
@@ -13312,7 +13312,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f10cdfa4-e6e1-4eb2-94b9-ad8562c038bd")
+			(uuid "e03b6fe6-55ef-4ced-8a65-91befe38e526")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -2.4)
@@ -13324,7 +13324,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f10cdfa4-e6e1-4eb2-94b9-ad8562c038bd")
+			(uuid "ab8f08a3-6211-4ec4-9e4f-c86120173e71")
 		)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -13335,7 +13335,7 @@
 			(net 1 "GND")
 			(pinfunction "1")
 			(pintype "input")
-			(uuid "f10cdfa4-e6e1-4eb2-94b9-ad8562c038bd")
+			(uuid "4ed94640-7b19-469c-a276-538522980f65")
 		)
 		(pad "1" thru_hole circle
 			(at 0 2.4)
@@ -13347,7 +13347,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f10cdfa4-e6e1-4eb2-94b9-ad8562c038bd")
+			(uuid "0598e3e1-fd52-45c4-86e1-d40c3ed02f15")
 		)
 		(pad "1" thru_hole circle
 			(at 1.697056 -1.697056)
@@ -13359,7 +13359,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f10cdfa4-e6e1-4eb2-94b9-ad8562c038bd")
+			(uuid "c232a604-5da4-490a-8310-5158ae6f2c0c")
 		)
 		(pad "1" thru_hole circle
 			(at 1.697056 1.697056)
@@ -13371,7 +13371,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f10cdfa4-e6e1-4eb2-94b9-ad8562c038bd")
+			(uuid "c6b4c276-2009-4375-8bec-401b52857124")
 		)
 		(pad "1" thru_hole circle
 			(at 2.4 0)
@@ -13383,7 +13383,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f10cdfa4-e6e1-4eb2-94b9-ad8562c038bd")
+			(uuid "7ac51402-de8f-4916-89ee-ce3e4afd81f4")
 		)
 		(embedded_fonts no)
 	)
