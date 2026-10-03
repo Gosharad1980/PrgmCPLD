@@ -212,6 +212,7 @@
       ],
       "track_widths": [
         0.0,
+        0.4,
         0.5,
         1.0
       ],
@@ -688,7 +689,7 @@
         "uuid": "b26d10c1-0874-459a-80a4-e525262e670c"
       }
     ],
-    "used_designators": "#PWR11-18",
+    "used_designators": "#PWR11-18,#PWR159-165,PCIe_CAN_1,PCIe_SPI_1,#FLG105",
     "variants": []
   },
   "sheets": [
@@ -707,6 +708,10 @@
     [
       "86aa8d48-0235-4102-915e-8f1cd64e58d7",
       "JTAG2IDC"
+    ],
+    [
+      "76e5eced-cbe1-4207-a03b-26a4af179ac9",
+      "Connection PCI CAN Express"
     ]
   ],
   "text_variables": {},

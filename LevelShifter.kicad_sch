@@ -956,7 +956,7 @@
 	)
 	(hierarchical_label "Ground"
 		(shape bidirectional)
-		(at 165.1 95.25 270)
+		(at 170.18 95.25 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1044,7 +1044,7 @@
 	)
 	(hierarchical_label "VccT"
 		(shape bidirectional)
-		(at 165.1 90.17 90)
+		(at 170.18 90.17 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1088,7 +1088,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 165.1 92.71 180)
+		(at 170.18 92.71 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1098,7 +1098,7 @@
 		(dnp no)
 		(uuid "b89ec4e4-9427-4090-b5f8-b2dab9250cf8")
 		(property "Reference" "C_9"
-			(at 158.75 92.71 0)
+			(at 163.83 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1109,7 +1109,7 @@
 			)
 		)
 		(property "Value" "0.1µF"
-			(at 158.75 95.25 0)
+			(at 163.83 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1120,7 +1120,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
-			(at 165.1 92.71 0)
+			(at 170.18 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1131,7 +1131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 92.71 0)
+			(at 170.18 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1142,7 +1142,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 92.71 0)
+			(at 170.18 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

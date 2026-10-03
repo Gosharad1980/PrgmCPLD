@@ -26,8 +26,8 @@
       "pads": true,
       "text": true,
       "tracks": true,
-      "vias": false,
-      "zones": false
+      "vias": true,
+      "zones": true
     },
     "visible_items": [
       "vias",
@@ -98,7 +98,7 @@
       91,
       71,
       91,
-      636
+      638
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
@@ -111,7 +111,7 @@
     "show_unconnected_nets": false,
     "show_zero_pad_nets": false,
     "sort_ascending": false,
-    "sorting_column": 2
+    "sorting_column": 5
   },
   "open_jobsets": [],
   "project": {

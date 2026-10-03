@@ -1462,7 +1462,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d3fa6e0-75c1-45b7-95be-eb0e0510a436")
-		(property "Reference" "J1"
+		(property "Reference" "J15"
 			(at 120.396 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1550,7 +1550,7 @@
 		(instances
 			(project "PrgmCPLD"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c/86aa8d48-0235-4102-915e-8f1cd64e58d7"
-					(reference "J1")
+					(reference "J15")
 					(unit 1)
 				)
 			)
