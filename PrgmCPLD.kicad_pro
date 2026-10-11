@@ -548,7 +548,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "plot-gerbers",
+      "plot": "PrgmCPLD-gerbers",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

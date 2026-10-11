@@ -5119,6 +5119,10 @@
 		(uuid "8c308e37-7077-4e39-9d88-dd8d4a1ac889")
 	)
 	(no_connect
+		(at 228.6 87.63)
+		(uuid "8f1c76ac-6699-46dc-8520-d9eb148cc4ee")
+	)
+	(no_connect
 		(at 99.06 138.43)
 		(uuid "923465a3-f7d6-4f06-a13b-eb1d918b4318")
 	)
@@ -5149,6 +5153,10 @@
 	(no_connect
 		(at 30.48 153.67)
 		(uuid "98c9cf08-99fb-4ae9-b03c-72bb502918aa")
+	)
+	(no_connect
+		(at 231.14 87.63)
+		(uuid "9918cdd2-e2f8-45ae-bd43-d663decade2a")
 	)
 	(no_connect
 		(at 99.06 156.21)
@@ -6822,30 +6830,6 @@
 			)
 		)
 	)
-	(global_label "VccU_5V"
-		(shape input)
-		(at 231.14 87.63 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2f22300c-33a9-4be4-8499-5186c6718313")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.14 76.7828 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "VccT"
 		(shape bidirectional)
 		(at 172.72 50.8 90)
@@ -7827,30 +7811,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "VccU_3V3"
-		(shape input)
-		(at 228.6 87.63 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "da369fac-48ba-4012-ba8a-5aa1882b2b22")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 75.5733 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
