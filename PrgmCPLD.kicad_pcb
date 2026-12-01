@@ -93,7 +93,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(aux_axis_origin 203.2 134.62)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
@@ -14680,7 +14679,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "+D39"
+	(gr_text "+D57"
 		(at 180.34 107.315 0)
 		(layer "F.SilkS")
 		(uuid "7c1b417d-7b73-48df-ae80-1407d6e8d912")
@@ -14860,7 +14859,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "D59"
+	(gr_text "D62"
 		(at 190.5 99.695 0)
 		(layer "F.SilkS")
 		(uuid "3b38f864-2d62-4727-b0b0-6db749d37257")
@@ -15915,7 +15914,7 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "+D39"
+	(gr_text "+D57"
 		(at 184.785 107.223 0)
 		(layer "B.SilkS")
 		(uuid "9184c8a0-5aac-4c45-99d4-d3917109ee35")
@@ -16035,7 +16034,7 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "D59"
+	(gr_text "D62"
 		(at 194.31 99.6285 0)
 		(layer "B.SilkS")
 		(uuid "fd3bfdc3-0b6f-4fc2-9c7f-aa3fc112239d")
