@@ -93,9 +93,10 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(aux_axis_origin 203.2 134.62)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(layerselection 0x00000000_00000000_55555555_55555570)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions yes)
@@ -128,7 +129,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "plot-gerbers")
+			(outputdirectory "PrgmCPLD-gerbers")
 		)
 	)
 	(footprint "AVR_H128-CAN:SW_Slide_SPDT_Angled_CK_OS102011MA1Q_GND"
@@ -14679,6 +14680,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "GCLK2"
+		(at 179.705 97.155 0)
+		(layer "F.SilkS")
+		(uuid "8f3c4d27-dc2f-471a-b55f-fed779b7c2ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "+D57"
 		(at 180.34 107.315 0)
 		(layer "F.SilkS")
@@ -14847,10 +14860,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "X"
-		(at 183.515 97.155 0)
+	(gr_text "CK3"
+		(at 190.5 97.155 0)
 		(layer "F.SilkS")
-		(uuid "8f3c4d27-dc2f-471a-b55f-fed779b7c2ee")
+		(uuid "fdc7032f-fdb8-4286-9042-3d99b99db0f2")
 		(effects
 			(font
 				(size 1 1)
@@ -15027,7 +15040,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "X"
+	(gr_text "GCLR"
 		(at 191.135 92.075 0)
 		(layer "F.SilkS")
 		(uuid "b4bbca6f-aa4d-42df-b68c-23fe30b0ad0f")
@@ -15039,22 +15052,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "X"
+	(gr_text "GCLK1"
 		(at 191.135 94.615 0)
 		(layer "F.SilkS")
 		(uuid "bf63e4ff-9c68-49d5-b9d2-254c521b84e0")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "X"
-		(at 191.135 97.155 0)
-		(layer "F.SilkS")
-		(uuid "fdc7032f-fdb8-4286-9042-3d99b99db0f2")
 		(effects
 			(font
 				(size 1 1)
