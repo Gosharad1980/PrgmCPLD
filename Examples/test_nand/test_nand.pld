@@ -1,0 +1,51 @@
+Name     test_nand ;
+PartNo   ATF1504AS;
+Date     11/19/2026, 12:12:48 AM ;
+Revision 01 ;
+Designer 44895f1f4d303561db5abf6241bedbcf7b6b7b3f9bc98f67f57f502b312eeff1 ;
+Company   ;
+Assembly None ;
+Location  ;
+Device   f1504ispplcc44;
+
+/* JTAG Pins PLCC44 package
+ TDI  Pin7   MC4
+ TDO  Pin38  MC20
+ TMS  Pin13  MC9
+ TCK  Pin32  MC25
+*/
+
+/*
+ * Inputs:  define inputs to build simple gates from
+ */
+
+Pin  6 = a; /* MC A11 */
+Pin  5 = b; /* MC A14 */
+
+
+/*
+ * Outputs:  define outputs as active HI levels
+ *
+ */
+
+Pin 28 = inva;		/* MC C40 */
+Pin 29 = invb;		/* MC C41 */
+Pin 31 = andgate;	/* MC C46 */
+Pin 33 = nandgate;	/* MC D49 */
+Pin 34 = orgate;	/* MC D51 */
+Pin 36 = norgate;	/* MC D52 */
+Pin 37 = xorgate;	/* MC D53 */
+Pin 39 = xnorgate;	/* MC D57 */
+
+/*
+ * Logic:  examples of simple gates expressed in CUPL
+ */
+
+inva = !a;              /* inverters */
+invb = !b;
+andgate  = a & b;           /* and gate */
+nandgate = !(a & b);        /* nand gate */
+orgate   = a # b;           /* or gate */
+norgate  = !(a # b);        /* nor gate */
+xorgate  = a $ b;           /* exclusive or gate */
+xnorgate = !(a $ b);        /* exclusive nor gate */

@@ -1,0 +1,49 @@
+Name     74HCT4040 ;
+PartNo   ATF1504AS;
+Date     11/19/2026, 12:12:48 AM ;
+Revision 01 ;
+Designer 44895f1f4d303561db5abf6241bedbcf7b6b7b3f9bc98f67f57f502b312eeff1 ;
+Company   ;
+Assembly None ;
+Location  ;
+Device   f1504ispplcc44;
+
+/* JTAG Pins PLCC44 package
+ TDI  Pin7   MC4
+ TDO  Pin38  MC20
+ TMS  Pin13  MC9
+ TCK  Pin32  MC25
+*/
+PROPERTY ATMEL {POWER_RESET = OFF};
+PROPERTY ATMEL {PIN_KEEP = ON};
+PROPERTY ATMEL {PREASSIGN = KEEP};
+PROPERTY ATMEL {JTAG=ON};   /* We are NOT using all the pins */
+
+PIN     1       =       GCLR;
+PIN     44      =       ForceJTAGVpp;
+PIN     43      =       GCLK1;
+
+/*
+ * Inputs:  define inputs to build simple gates from
+ */
+
+/* Pin 40 = TCLK; */
+Node [Q11..0];
+
+/*
+ * Outputs:  define outputs as active HI levels
+ *
+ */
+
+Pin 28 = LED;
+/* Pin 33 = FeedBack; */
+
+FIELD COUNTER = [LED, Q10..0];
+
+/*
+ * Logic:  examples of simple gates expressed in CUPL
+ */
+
+COUNTER.t  = 'b'111111111111;
+COUNTER.ck = [!Q10, !Q9, !Q8, !Q7, !Q6, !Q5, !Q4, !Q3, !Q2, !Q1, !Q0, !GCLK1.io];
+COUNTER.ar = 'b'000000000000;
