@@ -93,7 +93,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(aux_axis_origin 203.2 134.62)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_55555570)
@@ -2298,7 +2297,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -13.12 18.199999)
