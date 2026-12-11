@@ -495,6 +495,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -692,7 +693,7 @@
         "uuid": "b26d10c1-0874-459a-80a4-e525262e670c"
       }
     ],
-    "used_designators": "#PWR11-18,#PWR159-165,PCIe_CAN_1,PCIe_SPI_1,#FLG105",
+    "used_designators": "#FLG105,#PWR11-18,#PWR159-165,PCIe_CAN_1,PCIe_SPI_1",
     "variants": []
   },
   "sheets": [
