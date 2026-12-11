@@ -5,7 +5,6 @@ Programing board and programing procedure for CPLD ATF15xx
 
 
 # Board details
-![Board details](./img/BoardDetails.JPG)
 ![Board PLCC44](./img/PLCC44.JPG)
 ![Board PLCC84](./img/PLCC84.JPG)
 ![Board Tear down](./img/TearDown.JPG)
