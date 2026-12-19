@@ -22,7 +22,6 @@ Device   f1504ispplcc44;
 Pin  6 = a; /* MC A11 */
 Pin  5 = b; /* MC A14 */
 
-
 /*
  * Outputs:  define outputs as active HI levels
  *
