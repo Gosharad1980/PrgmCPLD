@@ -2,7 +2,7 @@
   "board": {
     "active_layer": 0,
     "active_layer_preset": "",
-    "auto_track_width": false,
+    "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
     "high_contrast_mode": 0,
@@ -17,7 +17,7 @@
     },
     "prototype_zone_fills": false,
     "selection_filter": {
-      "dimensions": false,
+      "dimensions": true,
       "footprints": true,
       "graphics": true,
       "keepouts": false,
@@ -37,10 +37,7 @@
       "grid",
       "footprints_front",
       "footprints_back",
-<<<<<<< HEAD
-=======
       "footprint_values",
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
       "footprint_references",
       "tracks",
       "drc_errors",
@@ -101,11 +98,7 @@
       91,
       71,
       91,
-<<<<<<< HEAD
-      91
-=======
       636
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
@@ -114,28 +107,18 @@
     "filter_text": "",
     "group_by_constraint": false,
     "group_by_netclass": false,
-<<<<<<< HEAD
-    "show_unconnected_nets": false,
-    "show_zero_pad_nets": false,
-    "sort_ascending": true,
-    "sorting_column": 0
-=======
     "show_time_domain_details": false,
     "show_unconnected_nets": false,
     "show_zero_pad_nets": false,
     "sort_ascending": false,
     "sorting_column": 2
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
   },
   "open_jobsets": [],
   "project": {
     "files": []
   },
   "schematic": {
-<<<<<<< HEAD
-=======
     "hierarchy_collapsed": [],
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
     "selection_filter": {
       "graphics": true,
       "images": true,
@@ -143,10 +126,7 @@
       "lockedItems": false,
       "otherItems": true,
       "pins": true,
-<<<<<<< HEAD
-=======
       "ruleAreas": true,
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
       "symbols": true,
       "text": true,
       "wires": true

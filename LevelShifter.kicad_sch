@@ -1,13 +1,7 @@
 (kicad_sch
-<<<<<<< HEAD
-	(version 20250114)
-	(generator "eeschema")
-	(generator_version "9.0")
-=======
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 	(uuid "751a9efc-d402-4770-8b50-f3104ddebda0")
 	(paper "A4")
 	(lib_symbols
@@ -19,149 +13,6 @@
 				(offset 0.254)
 				(hide yes)
 			)
-<<<<<<< HEAD
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0.254 1.778 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Small"
-				(at 0.254 -2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "capacitor cap"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_Small_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:R_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-=======
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -549,8 +400,6 @@
 						(type none)
 					)
 				)
-<<<<<<< HEAD
-=======
 				(pin input inverted
 					(at -12.7 -10.16 0)
 					(length 5.08)
@@ -569,7 +418,6 @@
 						)
 					)
 				)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 				(pin input line
 					(at -12.7 12.7 0)
 					(length 5.08)
@@ -588,8 +436,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-=======
 				(pin output line
 					(at 12.7 2.54 180)
 					(length 5.08)
@@ -608,7 +454,6 @@
 						)
 					)
 				)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 				(pin input line
 					(at -12.7 10.16 0)
 					(length 5.08)
@@ -627,8 +472,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-=======
 				(pin output line
 					(at 12.7 0 180)
 					(length 5.08)
@@ -647,7 +490,6 @@
 						)
 					)
 				)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 				(pin input line
 					(at -12.7 7.62 0)
 					(length 5.08)
@@ -666,8 +508,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-=======
 				(pin output line
 					(at 12.7 -2.54 180)
 					(length 5.08)
@@ -686,7 +526,6 @@
 						)
 					)
 				)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 				(pin input line
 					(at -12.7 5.08 0)
 					(length 5.08)
@@ -705,28 +544,17 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin input line
-					(at -12.7 2.54 0)
-					(length 5.08)
-					(name "2A0"
-=======
 				(pin output line
 					(at 12.7 -5.08 180)
 					(length 5.08)
 					(name "2Y3"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-<<<<<<< HEAD
-					(number "17"
-=======
 					(number "9"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -734,46 +562,17 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin input line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name "2A1"
-=======
 				(pin power_in line
 					(at 0 -20.32 90)
 					(length 5.08)
 					(name "GND"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-<<<<<<< HEAD
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -2.54 0)
-					(length 5.08)
-					(name "2A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-=======
 					(number "10"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -799,26 +598,16 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin input inverted
-					(at -12.7 -10.16 0)
-					(length 5.08)
-					(name "1OE"
-=======
 				(pin output line
 					(at 12.7 5.08 180)
 					(length 5.08)
 					(name "1Y3"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-<<<<<<< HEAD
-					(number "1"
-=======
 					(number "12"
 						(effects
 							(font
@@ -928,7 +717,6 @@
 						)
 					)
 					(number "18"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -972,171 +760,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin power_in line
-					(at 0 -20.32 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 12.7 180)
-					(length 5.08)
-					(name "1Y0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 10.16 180)
-					(length 5.08)
-					(name "1Y1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 7.62 180)
-					(length 5.08)
-					(name "1Y2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 5.08 180)
-					(length 5.08)
-					(name "1Y3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 2.54 180)
-					(length 5.08)
-					(name "2Y0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 0 180)
-					(length 5.08)
-					(name "2Y1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 -2.54 180)
-					(length 5.08)
-					(name "2Y2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 -5.08 180)
-					(length 5.08)
-					(name "2Y3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-=======
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			)
 			(symbol "74HC244-74xx_1_1"
 				(rectangle
@@ -1554,66 +1177,43 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-<<<<<<< HEAD
-		(uuid "b89ec4e4-9427-4090-b5f8-b2dab9250cf8")
-		(property "Reference" "C_9"
-			(at 158.75 92.71 0)
-=======
 		(uuid "d897f5f6-5f67-4c32-9d5d-fe33eda34223")
 		(property "Reference" "R7"
 			(at 100.076 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-<<<<<<< HEAD
-		(property "Value" "0.1µF"
-			(at 158.75 95.25 0)
-=======
 		(property "Value" "10kR"
 			(at 99.822 111.506 90)
 			(show_name no)
 			(do_not_autoplace no)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-<<<<<<< HEAD
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm"
-			(at 165.1 92.71 0)
-=======
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 100.33 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-<<<<<<< HEAD
-		(property "Datasheet" "~"
-			(at 165.1 92.71 0)
-=======
 		(property "Datasheet" ""
 			(at 100.33 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1621,81 +1221,10 @@
 			)
 		)
 		(property "Description" ""
-<<<<<<< HEAD
-			(at 165.1 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b7ac52c7-14af-46e0-90d1-7502206e3581")
-		)
-		(pin "2"
-			(uuid "801d2cc1-fcbf-4008-85b8-730124934d00")
-		)
-		(instances
-			(project "PrgmCPLD"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c/53037b20-c213-4373-a7cc-9e1ba318e54f"
-					(reference "C_9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 100.33 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d897f5f6-5f67-4c32-9d5d-fe33eda34223")
-		(property "Reference" "R7"
-			(at 100.076 106.934 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10kR"
-			(at 99.822 111.506 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
-			(at 100.33 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 100.33 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 100.33 109.22 0)
-=======
 			(at 100.33 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -1,13 +1,7 @@
 (kicad_sch
-<<<<<<< HEAD
-	(version 20250114)
-	(generator "eeschema")
-	(generator_version "9.0")
-=======
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 	(uuid "b26d10c1-0874-459a-80a4-e525262e670c")
 	(paper "A4")
 	(lib_symbols
@@ -804,297 +798,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-					(at -5.08 17.78 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 15.24 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 12.7 0)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 10.16 0)
-					(length 3.81)
-					(name "Pin_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 7.62 0)
-					(length 3.81)
-					(name "Pin_11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -10.16 0)
-					(length 3.81)
-					(name "Pin_25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -12.7 0)
-					(length 3.81)
-					(name "Pin_27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -15.24 0)
-					(length 3.81)
-					(name "Pin_29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -17.78 0)
-					(length 3.81)
-					(name "Pin_31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -20.32 0)
-					(length 3.81)
-					(name "Pin_33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-=======
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 20.32 180)
 					(length 3.81)
 					(name "Pin_2"
@@ -1113,8 +816,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 17.78 0)
 					(length 3.81)
 					(name "Pin_3"
@@ -1133,7 +834,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 17.78 180)
 					(length 3.81)
 					(name "Pin_4"
@@ -1152,8 +852,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 15.24 0)
 					(length 3.81)
 					(name "Pin_5"
@@ -1172,7 +870,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 15.24 180)
 					(length 3.81)
 					(name "Pin_6"
@@ -1191,8 +888,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 12.7 0)
 					(length 3.81)
 					(name "Pin_7"
@@ -1211,7 +906,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 12.7 180)
 					(length 3.81)
 					(name "Pin_8"
@@ -1230,8 +924,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 10.16 0)
 					(length 3.81)
 					(name "Pin_9"
@@ -1250,7 +942,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 10.16 180)
 					(length 3.81)
 					(name "Pin_10"
@@ -1269,8 +960,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 7.62 0)
 					(length 3.81)
 					(name "Pin_11"
@@ -1289,7 +978,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 7.62 180)
 					(length 3.81)
 					(name "Pin_12"
@@ -1308,8 +996,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_13"
@@ -1328,7 +1014,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 5.08 180)
 					(length 3.81)
 					(name "Pin_14"
@@ -1347,8 +1032,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_15"
@@ -1367,7 +1050,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 2.54 180)
 					(length 3.81)
 					(name "Pin_16"
@@ -1386,8 +1068,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_17"
@@ -1406,7 +1086,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 0 180)
 					(length 3.81)
 					(name "Pin_18"
@@ -1425,8 +1104,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_19"
@@ -1445,7 +1122,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 -2.54 180)
 					(length 3.81)
 					(name "Pin_20"
@@ -1464,8 +1140,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 -5.08 0)
 					(length 3.81)
 					(name "Pin_21"
@@ -1484,7 +1158,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 -5.08 180)
 					(length 3.81)
 					(name "Pin_22"
@@ -1503,8 +1176,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 -7.62 0)
 					(length 3.81)
 					(name "Pin_23"
@@ -1523,7 +1194,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 -7.62 180)
 					(length 3.81)
 					(name "Pin_24"
@@ -1542,8 +1212,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 -10.16 0)
 					(length 3.81)
 					(name "Pin_25"
@@ -1562,7 +1230,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 -10.16 180)
 					(length 3.81)
 					(name "Pin_26"
@@ -1581,8 +1248,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 -12.7 0)
 					(length 3.81)
 					(name "Pin_27"
@@ -1601,7 +1266,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 -12.7 180)
 					(length 3.81)
 					(name "Pin_28"
@@ -1620,8 +1284,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 -15.24 0)
 					(length 3.81)
 					(name "Pin_29"
@@ -1640,7 +1302,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 -15.24 180)
 					(length 3.81)
 					(name "Pin_30"
@@ -1659,8 +1320,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 -17.78 0)
 					(length 3.81)
 					(name "Pin_31"
@@ -1679,7 +1338,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 -17.78 180)
 					(length 3.81)
 					(name "Pin_32"
@@ -1698,8 +1356,6 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-=======
 					(at -5.08 -20.32 0)
 					(length 3.81)
 					(name "Pin_33"
@@ -1718,7 +1374,6 @@
 					)
 				)
 				(pin passive line
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(at 7.62 -20.32 180)
 					(length 3.81)
 					(name "Pin_34"
@@ -1833,24 +1488,9 @@
 				(polyline
 					(pts
 						(xy -1.524 0.508) (xy 1.524 0.508)
-<<<<<<< HEAD
 					)
 					(stroke
 						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-=======
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
-					)
-					(stroke
-						(width 0.3302)
 						(type default)
 					)
 					(fill
@@ -2372,17 +2012,17 @@
 				)
 			)
 			(symbol "ATF1504A - PLCC44_1_1"
-				(pin bidirectional line
-					(at -15.24 20.32 0)
+				(pin input line
+					(at 15.24 10.16 180)
 					(length 2.54)
-					(name "I/O/TDI"
+					(name "I/GCLR"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "7"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2390,10 +2030,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin bidirectional line
-					(at -15.24 17.78 0)
-=======
 				(pin input line
 					(at 15.24 12.7 180)
 					(length 2.54)
@@ -2541,34 +2177,15 @@
 				)
 				(pin power_in line
 					(at 0 -27.94 90)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(length 2.54)
-					(name "I/O"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 15.24 0)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2641,6 +2258,24 @@
 						)
 					)
 					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 25.4 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2756,8 +2391,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-=======
 				(pin passive line
 					(at 0 -27.94 90)
 					(length 2.54)
@@ -2796,7 +2429,6 @@
 						)
 					)
 				)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 				(pin bidirectional line
 					(at -15.24 -12.7 0)
 					(length 2.54)
@@ -2887,17 +2519,17 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 25.4 270)
+				(pin bidirectional line
+					(at 15.24 -22.86 180)
 					(length 2.54)
-					(name "VCC"
+					(name "I/O"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "15"
+					(number "29"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2906,28 +2538,17 @@
 					)
 				)
 				(pin passive line
-<<<<<<< HEAD
-					(at 0 25.4 270)
-					(length 2.54)
-					(hide yes)
-					(name "VCC"
-=======
 					(at 0 -27.94 90)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-<<<<<<< HEAD
-					(number "23"
-=======
 					(number "30"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2935,27 +2556,16 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin passive line
-					(at 0 25.4 270)
-					(length 2.54)
-					(hide yes)
-					(name "VCC"
-=======
 				(pin bidirectional line
 					(at 15.24 -20.32 180)
 					(length 2.54)
 					(name "I/O"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-<<<<<<< HEAD
-					(number "3"
-=======
 					(number "31"
 						(effects
 							(font
@@ -3011,7 +2621,6 @@
 						)
 					)
 					(number "34"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3038,19 +2647,16 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -27.94 90)
+				(pin bidirectional line
+					(at 15.24 -10.16 180)
 					(length 2.54)
-					(name "GND"
+					(name "I/O"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-<<<<<<< HEAD
-					(number "10"
-=======
 					(number "36"
 						(effects
 							(font
@@ -3142,7 +2748,6 @@
 						)
 					)
 					(number "41"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3154,47 +2759,6 @@
 					(at 0 -27.94 90)
 					(length 2.54)
 					(hide yes)
-<<<<<<< HEAD
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -27.94 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -27.94 90)
-					(length 2.54)
-					(hide yes)
-=======
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 					(name "GND"
 						(effects
 							(font
@@ -3210,100 +2774,17 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin bidirectional line
-					(at 15.24 20.32 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 17.78 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 15.24 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 12.7 180)
-					(length 2.54)
-					(name "I/OE2/GCLK2"
-=======
 				(pin input line
 					(at 15.24 5.08 180)
 					(length 2.54)
 					(name "I/GCLK1"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-<<<<<<< HEAD
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 10.16 180)
-					(length 2.54)
-					(name "I/GCLR"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-=======
 					(number "43"
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3329,225 +2810,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin input line
-					(at 15.24 5.08 180)
-					(length 2.54)
-					(name "I/GCLK1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 2.54 180)
-					(length 2.54)
-					(name "I/O/GCLK3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 0 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "40"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -2.54 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "39"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -5.08 180)
-					(length 2.54)
-					(name "I/O/TDO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -7.62 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "37"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -10.16 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -12.7 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -15.24 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -17.78 180)
-					(length 2.54)
-					(name "I/O/TCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -20.32 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -22.86 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-=======
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			)
 			(embedded_fonts no)
 		)
@@ -3648,8 +2910,6 @@
 				)
 			)
 			(symbol "ATF1504A - PLCC84_1_1"
-<<<<<<< HEAD
-=======
 				(pin input line
 					(at 0 34.29 270)
 					(length 2.54)
@@ -3848,7 +3108,6 @@
 						)
 					)
 				)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 				(pin bidirectional line
 					(at -34.29 25.4 0)
 					(length 2.54)
@@ -4228,24 +3487,6 @@
 					)
 				)
 				(pin bidirectional line
-					(at -25.4 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
 					(at -25.4 -34.29 90)
 					(length 2.54)
 					(name "I/O"
@@ -4256,24 +3497,6 @@
 						)
 					)
 					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4300,24 +3523,6 @@
 					)
 				)
 				(pin bidirectional line
-					(at -20.32 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
 					(at -20.32 -34.29 90)
 					(length 2.54)
 					(name "I/O"
@@ -4328,24 +3533,6 @@
 						)
 					)
 					(number "35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4371,24 +3558,6 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -15.24 34.29 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin bidirectional line
 					(at -15.24 -34.29 90)
 					(length 2.54)
@@ -4407,24 +3576,6 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at -12.7 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
 					(at -12.7 -34.29 90)
 					(length 2.54)
@@ -4436,24 +3587,6 @@
 						)
 					)
 					(number "38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4497,24 +3630,6 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -5.08 34.29 270)
-					(length 2.54)
-					(name "VCCINT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin bidirectional line
 					(at -5.08 -34.29 90)
 					(length 2.54)
@@ -4526,24 +3641,6 @@
 						)
 					)
 					(number "41"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 34.29 270)
-					(length 2.54)
-					(name "GCLK2/OE2/I"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4569,24 +3666,6 @@
 						)
 					)
 				)
-				(pin input line
-					(at 0 34.29 270)
-					(length 2.54)
-					(name "I/GCLR"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
 					(at 0 -34.29 90)
 					(length 2.54)
@@ -4605,8 +3684,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-=======
 				(pin bidirectional line
 					(at 2.54 -34.29 90)
 					(length 2.54)
@@ -5327,7 +4404,6 @@
 						)
 					)
 				)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 				(pin input line
 					(at 2.54 34.29 270)
 					(length 2.54)
@@ -5346,729 +4422,6 @@
 						)
 					)
 				)
-<<<<<<< HEAD
-				(pin bidirectional line
-					(at 2.54 -34.29 90)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "44"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 5.08 34.29 270)
-					(length 2.54)
-					(name "GCLK1/I"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "83"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 -34.29 90)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "45"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 34.29 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "82"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 7.62 -34.29 90)
-					(length 2.54)
-					(name "I/O/PD2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "46"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 34.29 270)
-					(length 2.54)
-					(name "GCLK3/I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "81"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 10.16 -34.29 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "47"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "80"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 -34.29 90)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "48"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "79"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -34.29 90)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "49"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 34.29 270)
-					(length 2.54)
-					(name "VCCIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "78"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 -34.29 90)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "50"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 20.32 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "77"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 20.32 -34.29 90)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "51"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 22.86 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "76"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 22.86 -34.29 90)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "52"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 25.4 34.29 270)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "75"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 25.4 -34.29 90)
-					(length 2.54)
-					(name "VCCIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "53"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 25.4 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "74"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 22.86 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "73"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 34.29 20.32 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "72"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 17.78 180)
-					(length 2.54)
-					(name "I/O/TDO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "71"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 15.24 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "70"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 12.7 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "69"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 10.16 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "68"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 7.62 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "67"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 34.29 5.08 180)
-					(length 2.54)
-					(name "VCCIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "66"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 2.54 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "65"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 0 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "64"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -2.54 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "63"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -5.08 180)
-					(length 2.54)
-					(name "I/O/TCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "62"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -7.62 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "61"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -10.16 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "60"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 34.29 -12.7 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "59"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -15.24 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "58"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -17.78 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "57"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -20.32 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "56"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -22.86 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "55"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 34.29 -25.4 180)
-					(length 2.54)
-					(name "I/O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "54"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-=======
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			)
 			(embedded_fonts no)
 		)
@@ -6226,35 +4579,17 @@
 						)
 					)
 				)
-				(pin input line
-					(at 11.43 5.08 180)
-					(length 2.54)
-					(name "SHDN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
-					(at 11.43 2.54 180)
+					(at 11.43 -3.81 180)
 					(length 2.54)
-					(name "GND"
+					(name "Vcc"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "7"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6281,16 +4616,34 @@
 					)
 				)
 				(pin power_in line
-					(at 11.43 -3.81 180)
+					(at 11.43 2.54 180)
 					(length 2.54)
-					(name "Vcc"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "5"
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 11.43 5.08 180)
+					(length 2.54)
+					(name "SHDN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6470,24 +4823,6 @@
 					)
 				)
 				(pin bidirectional line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
 					(at 5.08 2.54 180)
 					(length 2.54)
 					(name "1"
@@ -6498,6 +4833,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6566,12 +4919,9 @@
 			)
 			(property "Value" "SW_SPDT_GND"
 				(at 0 -7.366 0)
-<<<<<<< HEAD
-=======
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -6682,24 +5032,6 @@
 					)
 				)
 				(pin bidirectional line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
 					(at 5.08 2.54 180)
 					(length 2.54)
 					(name "A"
@@ -6710,6 +5042,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6739,11 +5089,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:GND"
-<<<<<<< HEAD
-			(power)
-=======
 			(power global)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(pin_numbers
 				(hide yes)
 			)
@@ -6858,11 +5204,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:PWR_FLAG"
-<<<<<<< HEAD
-			(power)
-=======
 			(power global)
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(pin_numbers
 				(hide yes)
 			)
@@ -6987,11 +5329,7 @@
 		(fill
 			(type none)
 		)
-<<<<<<< HEAD
-		(uuid 016752c9-8f2d-47a3-a547-f42591c505a9)
-=======
 		(uuid "016752c9-8f2d-47a3-a547-f42591c505a9")
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 	)
 	(rectangle
 		(start 176.53 96.52)
@@ -7003,11 +5341,7 @@
 		(fill
 			(type none)
 		)
-<<<<<<< HEAD
-		(uuid d219ebe2-f7ad-428d-901c-fc8ff58c0aea)
-=======
 		(uuid "d219ebe2-f7ad-428d-901c-fc8ff58c0aea")
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 	)
 	(rectangle
 		(start 13.97 96.52)
@@ -7019,11 +5353,7 @@
 		(fill
 			(type none)
 		)
-<<<<<<< HEAD
-		(uuid debdebcb-d1c0-4f92-a31d-7c980c1c125d)
-=======
 		(uuid "debdebcb-d1c0-4f92-a31d-7c980c1c125d")
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 	)
 	(rectangle
 		(start 13.97 13.97)
@@ -7035,11 +5365,7 @@
 		(fill
 			(type none)
 		)
-<<<<<<< HEAD
-		(uuid e9e9a0ba-d20a-4351-8de5-07bbeb1b8263)
-=======
 		(uuid "e9e9a0ba-d20a-4351-8de5-07bbeb1b8263")
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 	)
 	(text "Programmateur"
 		(exclude_from_sim no)
@@ -14007,15 +12333,6 @@
 				)
 			)
 		)
-		(property "Var" "PLCC 44(+!)"
-			(at 143.51 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "29"
 			(uuid "a76cddd2-b6d1-4e3c-9e4e-f82cd090af32")
 		)
@@ -16363,15 +14680,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Var" "PLCC 84(+!)"
-			(at 63.5 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "30"
@@ -18857,11 +17165,7 @@
 		)
 		(pin "Vsupply" bidirectional
 			(at 158.75 81.28 180)
-<<<<<<< HEAD
-			(uuid "cc171f97-8cb9-4158-881c-f8fb9553c8f3")
-=======
 			(uuid "4163bbc4-f415-4e63-b9b0-fe6bf5dd2f54")
->>>>>>> 2933dde66299176a217b506117eb9018c400d16a
 			(effects
 				(font
 					(size 1.27 1.27)
