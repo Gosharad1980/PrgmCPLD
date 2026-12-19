@@ -6,11 +6,11 @@ This branch is no longer maintained.
 
 
 # Board details
-![Boards](./img/boards.JPG)
+![Boards](./img/Boards.JPG)
 ![Stack Up](./img/StackUp.JPG)
 ![Iner Bus](./img/InerBus.JPG)
-![Board PLCC44](./img/PLCC44.JPG)
-![Board PLCC84](./img/PLCC84.JPG)
+![Board PLCC44](./img/PLCC44.jpg)
+![Board PLCC84](./img/PLCC84.jpg)
 
 
 # Web sources	
