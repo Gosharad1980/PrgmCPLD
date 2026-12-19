@@ -19,7 +19,7 @@ I'm working under MS-Windows, but regarding blogs it's also functional with Wine
 
 
 # Code examples
-You can test those examples with the [v1.x branch](https://github.com/Gosharad1980/PrgmCPLD.git) of this board or my [ATF1504BreakOutBoard](https://github.com/Gosharad1980/ATF1504BreakOutBoard.git) project.
+You can test those examples with the [Combo](https://github.com/Gosharad1980/PrgmCPLD/tree/Combo) programing/BreakOutBoard branch of this board or my [ATF1504BreakOutBoard](https://github.com/Gosharad1980/ATF1504BreakOutBoard.git) project.
 
 ## [test_nand](./Examples/test_nand/)
 
