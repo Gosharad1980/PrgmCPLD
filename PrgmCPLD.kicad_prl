@@ -5,7 +5,7 @@
     "auto_track_width": false,
     "hidden_netclasses": [],
     "hidden_nets": [],
-    "high_contrast_mode": 1,
+    "high_contrast_mode": 0,
     "net_color_mode": 1,
     "opacity": {
       "images": 0.6,
@@ -15,6 +15,7 @@
       "vias": 1.0,
       "zones": 0.6
     },
+    "prototype_zone_fills": false,
     "selection_filter": {
       "dimensions": false,
       "footprints": true,
@@ -26,7 +27,7 @@
       "text": true,
       "tracks": true,
       "vias": false,
-      "zones": false
+      "zones": true
     },
     "visible_items": [
       "vias",
@@ -36,6 +37,10 @@
       "grid",
       "footprints_front",
       "footprints_back",
+<<<<<<< HEAD
+=======
+      "footprint_values",
+>>>>>>> 2933dde66299176a217b506117eb9018c400d16a
       "footprint_references",
       "tracks",
       "drc_errors",
@@ -51,6 +56,7 @@
     "zone_display_mode": 1
   },
   "git": {
+    "integration_disabled": false,
     "repo_password": "",
     "repo_type": "",
     "repo_username": "",
@@ -95,7 +101,11 @@
       91,
       71,
       91,
+<<<<<<< HEAD
       91
+=======
+      636
+>>>>>>> 2933dde66299176a217b506117eb9018c400d16a
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
@@ -104,16 +114,28 @@
     "filter_text": "",
     "group_by_constraint": false,
     "group_by_netclass": false,
+<<<<<<< HEAD
     "show_unconnected_nets": false,
     "show_zero_pad_nets": false,
     "sort_ascending": true,
     "sorting_column": 0
+=======
+    "show_time_domain_details": false,
+    "show_unconnected_nets": false,
+    "show_zero_pad_nets": false,
+    "sort_ascending": false,
+    "sorting_column": 2
+>>>>>>> 2933dde66299176a217b506117eb9018c400d16a
   },
   "open_jobsets": [],
   "project": {
     "files": []
   },
   "schematic": {
+<<<<<<< HEAD
+=======
+    "hierarchy_collapsed": [],
+>>>>>>> 2933dde66299176a217b506117eb9018c400d16a
     "selection_filter": {
       "graphics": true,
       "images": true,
@@ -121,6 +143,10 @@
       "lockedItems": false,
       "otherItems": true,
       "pins": true,
+<<<<<<< HEAD
+=======
+      "ruleAreas": true,
+>>>>>>> 2933dde66299176a217b506117eb9018c400d16a
       "symbols": true,
       "text": true,
       "wires": true
